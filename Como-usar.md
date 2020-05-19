@@ -25,7 +25,7 @@ Adicione no final do @NgModule
 ### Passo 2 - main.ts
 
 ```js
-import { defineCustomElements * wizPowerbiDefine } from '@wizsolucoes/wiz-powerbi/loader';
+import { defineCustomElements as wizPowerbiDefine } from '@wizsolucoes/wiz-powerbi/loader';
 ```
 no final do arquivo main.ts você chama o que importou
 ```
