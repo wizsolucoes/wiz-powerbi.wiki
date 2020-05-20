@@ -87,6 +87,7 @@ mycomponent.filters = filters
 ```
 
 > No React e Vue você pode usar o ref={} 
+
 > No angular você pode usar o @viewChild
 `@ViewChild("elementPowerbi", { static: true }) elementPowerbi: ElementRef;`
 
