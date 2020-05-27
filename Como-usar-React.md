@@ -22,5 +22,14 @@ applyPolyfills().then(() => {
 });
 ```
 
+```jsx
+<wiz-powerbi
+ id-pbi={state.id}
+ embed-url={state.embedUrl}
+ token={state.token}
+>
+</wiz-powerbi>
+```
+
 Você também pode olhar na documentação do Stenciljs 
 [Stencil documentação React](https://stenciljs.com/docs/react)
