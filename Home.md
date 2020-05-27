@@ -21,9 +21,9 @@ npm i @wizsolucoes/wiz-powerbi
 
 |Frameworks| Link|
 |--|--|
-|Angular| [Link](https://github.com/wizsolucoes/wiz-powerbi/wiki/Como-usar#passo-1---appmodulets)|
-|React | [Link](https://stenciljs.com/docs/react)|
-| Vue | [Link](https://stenciljs.com/docs/vue)|
+|Angular| [Link](https://github.com/wizsolucoes/wiz-powerbi/wiki/Como-usar-angular)|
+|React | [Link](https://github.com/wizsolucoes/wiz-powerbi/wiki/Como-usar-react)|
+| Vue | [Link](https://github.com/wizsolucoes/wiz-powerbi/wiki/Como-usar-Vue)|
 [outros](https://stenciljs.com/docs/overview)
 
 
@@ -78,8 +78,8 @@ const filters = [{
 	},
 	operator:  "eq",
 	values: ['212'],
-	filterType:  1, // pbi.models.FilterType.BasicFilter,
-	requireSingleSelection:  true  // Limits selection of values to one.
+	filterType:  1,
+	requireSingleSelection:  true
 }]
 
 const myComponent = document.querySelector('wiz-powerbi');
