@@ -21,7 +21,7 @@ applyPolyfills().then(() => {
   wizPowerbiDefine();
 });
 ```
-
+### Tag html
 ```jsx
 <wiz-powerbi
  id-pbi={state.id}
