@@ -3,7 +3,7 @@
 npm i @wizsolucoes/wiz-powerbi
 ```
 
-## Angular.js
+## Angular
 
 ### Passo 1 - app.module.ts
 Deve ser adicionado no arquivo _**app.module**_ a inclusão de CUSTOM_ELEMENTS_SCHEMA
